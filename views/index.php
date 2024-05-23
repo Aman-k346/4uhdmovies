@@ -1,3 +1,22 @@
 <?php
+require_once 'templates/Document.php';
 
-echo "Hello, World!";
+/**
+ * Define custom head content
+ */
+function customHead()
+{
+?>
+
+<?php
+}
+
+/**
+ * Extend the body content
+ */
+function customBody()
+{
+    ?>
+    <?php
+}
+?>
