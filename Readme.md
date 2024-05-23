@@ -1,4 +1,6 @@
-# Improvements
+# 4uhdmovies
+
+## Improvements
 
 - Navbar Categories hover is confusing
 - Rename Navbar Items
@@ -8,11 +10,11 @@
 - Create better button Contrast (Change light green to something else)
 - Adjust spacing in trending section
 
-## Dashboard
+### Dashboard
 
 - Make watch time, Watched, Coins and watch list Dynamic.
 
-## Additions
+### Additions
 
 - Add Search functionality
 - Add Filter functionality
@@ -25,4 +27,3 @@
 - Make use of php and connect everything to database
 - Use json or php file in file manager to store movie data only
 - Organize the code
-# 4uhdmovies
