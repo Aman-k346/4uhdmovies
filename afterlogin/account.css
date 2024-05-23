@@ -176,7 +176,7 @@ header.shadow .logo{
 }
 
 #searchBtn:hover {
-    background-color: #fa1216;
+    background-color: #16e100;
 }
 
 #menu-icon{
@@ -197,9 +197,10 @@ header.shadow .logo{
     color: var(--bg-color);
     font-weight: 400;
     border-radius: 0.5rem;
+white-space: nowrap;
 }
 .btn:hover{
-    background: #fa1216;
+    background: #16e100;
 }
 
 .btn-top {

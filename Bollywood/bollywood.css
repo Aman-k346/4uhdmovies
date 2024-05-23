@@ -75,7 +75,7 @@ header.shadow .logo{
 
 .movies-dropdown:hover .movies-dropdown-content {
     display: flex;
-    animation: fadeIn 0.3s ease-in-out;
+    animation: fadeIn 0.1s ease-in-out;
 }
 
 .movies-dropdown-content a {
@@ -172,7 +172,7 @@ header.shadow .logo{
 }
 
 #searchBtn:hover {
-    background-color: #fa1216;
+    background-color: #16e100;
 }
 
 #menu-icon{
@@ -189,7 +189,7 @@ header.shadow .logo{
     border-radius: 0.5rem;
 }
 .btn:hover{
-    background: #fa1216;
+    background: #16e100;
 }
 
 /* Home  */

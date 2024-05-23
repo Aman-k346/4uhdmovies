@@ -16,3 +16,9 @@ define('DB_USER', 'root');
 define('DB_PASS', '');
 define('DB_NAME', '4uhdmovies2');
 define('DB_PORT', '3306');
+
+// Other Configuration
+define('LOGO_JPEG','/assets/images/logo.jpeg');
+define('LOGO_PNG','/assets/images/logo.png');
+
+define('PRELOADER','/assets/media/preloader.gif');
