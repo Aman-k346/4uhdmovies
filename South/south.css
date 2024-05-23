@@ -1,0 +1,659 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    scroll-padding-top: 2rem;
+    scroll-behavior: smooth;
+}
+/* variables  */
+:root{
+    --main-color: #19fb00;
+    --text-color: #020307;
+    --bg-color: #fff;
+}
+
+body{
+    background: var(--text-color);
+    color: var(--bg-color);
+}
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 100px;
+    transition: 0.5s;
+    /* background: var(--main-color); */
+}
+header.shadow{
+    background: var(--bg-color);
+    box-shadow: 0 0 4px rgb(14 55 54/15%);
+}
+header.shadow .navbar a{
+    color: var(--text-color);
+}
+header.shadow .logo{
+    color: var(--text-color);
+}
+.logo{
+    font-size: 1.1rem;
+    font-weight: 600;
+    align-items: center;
+    color: var(--bg-color);
+    display: flex;
+    column-gap: 0.5rem;
+}
+.bx{
+    color: var(--main-color);
+}
+
+/* Movies Dropdown */
+.movies-dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: rgba(6, 6, 6, 0.55); /* Updated to use rgba for transparency */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    margin-top: 8px;
+    border-radius: 10px; /* Added border-radius */
+}
+
+.movies-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+.movies-dropdown:hover .movies-dropdown-content {
+    display: flex;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.movies-dropdown-content a {
+    color: var(--bg-color);
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.movies-dropdown-content a:hover {
+    background-color: rgba(255, 255, 255, 0.108);
+    color: var(--bg-color);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+.logo img {
+    width: 55px; /* Set the width as per your design */
+    height: auto; /* Maintain aspect ratio */
+    margin-right: 8px; /* Adjust as needed for spacing */
+}
+
+.navbar{
+    display: flex;
+    column-gap: 5rem;
+}
+.navbar li{
+    position: relative;
+}
+.navbar a{
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--bg-color);
+}
+.navbar a::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background: var(--main-color);
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    transition: 0.4s all linear;
+}
+.navbar a:hover::after,
+.navbar .home-active::after{
+    width: 100%;
+}
+/* Add this style to make the search icon visible */
+#menu-icon,
+.bx-search {
+    color: var(--bg-color);
+    font-size: 24px; /* Adjust the font size as needed */
+}
+#Signbs{
+    display: none;
+}
+
+.box {
+    position: relative;
+}
+
+.heart-icon{
+    position: absolute;
+    top: 10px;
+    right: 40px;
+    color:var(--bg-color);  
+    font-size: 24px;
+}
+
+.bookmark-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: var(--bg-color);  
+    font-size: 24px; /* Adjust size as needed */
+}
+
+.heart-icon.red {
+    color: red;
+}
+
+.bookmark-icon.green{
+    color: var(--main-color);
+}
+
+
+
+/* Adjust other styles as needed */
+.search-bar {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
+
+#searchInput {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#searchBtn {
+    background-color: var(--main-color);
+    size: 2rem;
+    border: none;
+    border-radius: 5px;
+    padding: 0.3rem;
+    margin-left: -2rem;
+    cursor: pointer;
+}
+
+#searchBtn:hover {
+    background-color: #fa1216;
+}
+
+#menu-icon{
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000001;
+    display: none;
+}
+.btn{
+    padding: 0.7rem 1.4rem;
+    background: var(--main-color);
+    color: var(--bg-color);
+    font-weight: 400;
+    border-radius: 0.5rem;
+}
+.btn:hover{
+    background: #fa1216;
+}
+
+/* Home  */
+section{
+    padding: 4.5rem 0 1.5rem;
+}
+.container{
+    width: 100%;
+    min-height: 640px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: rgb(2, 3, 7,0.5);
+}
+.container img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -1;
+}
+.swiper-pagination-bullet{
+    width: 6px !important;
+    height: 6px !important;
+    border-radius: 0.2rem !important;
+    background: var(--bg-color) !important;
+    opacity: 1 !important;
+}
+.swiper-pagination-bullet-active{
+    width: 1.5rem !important;
+    background: var(--main-color) !important;
+}
+.home-text{
+    z-index: 1000;
+    padding: 0 150px;
+}
+.home-text span{
+    color: var(--bg-color);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.home-text h1{
+    color: var(--bg-color);
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.play{
+    position: absolute;
+    right: 4rem;
+    bottom: 10%;
+}
+.play .bx{
+    background: var(--bg-color);
+    padding: 10px;
+    font-size: 2rem;
+    border-radius: 50%;
+    border: 4px solid rgb(2, 3, 7,0.5);
+    color: var(--main-color);
+}
+.play .bx:hover{
+    background: var(--main-color);
+    color: var(--bg-color);
+    transition: 0.3s all linear;
+}
+/* Movies */
+.heading{
+    max-width: 968px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--main-color);
+}
+.movies-container{
+    max-width: 968px;
+    margin-right: auto;
+    margin-left: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,auto));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.btn-d{
+    margin-top:1rem;
+    display: inline-block;
+    font-size: 1rem;
+    color: #fff;
+    background: var(--main-color);
+    border-radius: .5rem;
+    cursor: pointer;
+    padding: .8rem 2.7rem;
+    margin-bottom: 0.8rem;
+}
+
+.btn-d:hover{
+    background: red;
+    color: var(--bg-color);
+    letter-spacing: .1rem;
+}
+.box .box-img{
+    width: 100%;
+    height: 200px;
+    cursor: pointer;
+}
+.box .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.box .box-img img:hover{
+    transform: translateY(-10px);
+    transition: 0.4s all linear;
+}
+.box h3{
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.box span{
+    font-size: 14px;
+
+}
+
+.btn-top {
+    position: fixed;
+    bottom: 25px;
+    right: 15px;
+    background-color: var(--bg-color);
+    color: var(--main-color);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s;
+    z-index: 1000;
+}
+
+.btn-top.show {
+    display: flex;
+}
+
+.btn-top i {
+    font-size: 24px;
+}
+
+
+/* coming container */
+.coming-container{
+    display: grid;
+    gap: 1rem;
+    max-width: 968px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2rem;
+}
+.coming-container .box img:hover{
+    transform:translateY(0);
+}
+.coming-container .box img{
+    border-radius: 15px;
+}
+
+/* youtube */
+.youtube{
+    max-width: 968px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 2rem;
+}
+.youtube h2{
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.youtube form{
+    background: var(--bg-color);
+    padding: 10px;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+.youtube form input{
+    border: none;
+    outline: none;
+}
+.email{
+    width: 280px;
+}
+.youtube form input::placeholder{
+    color: var(--text-color);
+    font-size: 0.8rem;
+    font-weight: 400;
+
+}
+.youtube .btn{
+    text-transform: uppercase;
+    font-weight: 500;
+    cursor: pointer;
+}
+/* footer */
+.footer{
+    max-width: 968px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+.social{
+    display: flex;
+    align-items: center;
+    column-gap: 15px;
+}
+.social .bx{
+    background: var(--bg-color);
+    padding: 2px;
+    font-size: 2rem;
+    border-radius: 50%;
+    border: 4px solid rgb(2, 3,7,0.4);
+    color: var(--main-color);  
+}
+.social .bx:hover{
+    background: var(--main-color);
+    color: var(--bg-color);
+    transition: 0.2s all linear;
+}
+/* About Us Section */
+.about-us {
+    
+    color: var(--bg-color);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-us h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.about-us p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.about-us .btn {
+    background-color:var(--main-color);
+    color: var(--bg-color);
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.about-us .btn:hover {
+    background-color: red;
+}
+
+.copyright{
+     padding: 20px;
+     text-align: center;
+     color: var(--bg-color);
+}
+
+/* responsive */
+@media (max-width:1080px){
+    
+    .home-text{
+        padding: 0 100px;
+    }
+    .search-bar {
+        flex-grow: 1;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+}
+@media (max-width:991px){
+   
+    header{
+        padding: 18px 4%;
+    }
+    section{
+        padding: 50px 4%;
+    }
+    .home-text{
+        padding: 0 4%;
+    }
+    .home-text h1{
+        font-size: 3rem;
+    }
+}
+@media (max-width:774px){
+    #Signas{
+        display: none;
+    }
+    #Signbs{
+        display: inline;
+        margin-right: 12rem;
+        padding-left: 0.5rem;
+    }
+    header{
+        padding: 12px 4%;
+    }
+    #menu-icon{
+        display: initial;
+        color: var(--bg-color);
+    }
+    header.shadow #menu-icon{
+        color: var(--text-color);
+    }
+    .navbar{
+        position: absolute;
+        top: -570px;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        background:var(--bg-color);
+        row-gap: 1.4rem;
+        padding: 20px;
+        box-shadow: 4px 4px 0 4px rgb(14, 55, 54/15%);
+        transition: 0.2s all linear;
+        width: 100%;
+    }
+    .navbar a{
+        color: var(--text-color);
+    }
+    .navbar a:hover{
+        color: var(--main-color);
+        border-bottom: 1px solid var(--main-color);
+    }
+    .navbar a::after{
+        display: none;
+    }
+    .navbar.active{
+        top: 100%;
+    }
+    .home-text h1{
+        font-size: 2.4rem;
+    }
+    .btn{
+        padding: 0.6rem 1.2rem;
+    }
+    .search-bar {
+        flex-grow: 1;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+    
+    .movies-container{
+        grid-template-columns: repeat(auto-fit,minmax(160px,auto));
+    }
+    .movies-dropdown-content {
+        position: static;
+        background-color: var(--bg-color);
+        display: none;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .movies-dropdown:hover .movies-dropdown-content {
+        display: block;
+        animation: none;
+    }
+
+    .movies-buttons {
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .movies-dropdown-content a {
+        display: inline-block;
+    }
+}
+
+
+@media (max-width:472px){
+    .youtube form .email{
+        width: 190px;
+    }
+    
+    footer{
+        margin-top: -4rem;
+    }
+    #aboutme{
+        margin-top: -5rem;
+    }
+    .about-content{
+        padding: 1.2rem;
+    }
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        row-gap: 1rem;
+    }
+    .container{
+        width: 100%;
+        min-height: 500px;
+    }
+    header{
+        padding: 6px 4%;
+    }
+    .home-text h1{
+        font-size: 1.7rem;
+    }
+    .play{
+        right: 2rem;
+        bottom: 8%;
+    }
+    .play .bx{
+        padding: 7px;
+    }
+    .movies-container{
+        grid-template-columns: repeat(auto-fit,minmax(140px,auto));
+    }
+}
+

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>4uHDMovies</title>
+    <!-- Add the Schema Markup code here -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "WebSite",
+      "name": "4uHDMovies",
+      "alternateName" : ["4uHDMovies", "HD Movies", "Movies 4U","for you movies","hdmovies2","movie4u"],
+      "url": "https://4uhdmovies.site/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://4uhdmovies.site/?s={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    <!-- custom css -->
+    <link rel="stylesheet" href="main.css">
+    <link rel="shortcut icon" type="x-icon" href="/pics/b5.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+
+    <!-- Google Analytics tracking code -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6WX1HS0G6W"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-6WX1HS0G6W');
+    </script>
+</head>
+<body>
+    
+    <div id="preloader">
+        <img src="/videos/done.gif" alt="Preloader">
+    </div>
+
+     <!-- Navbar  -->
+    <header>
+        <a href="#home" class="logo">
+            <img src="/pics/b5.png" alt="4uHDmovies2 Logo">
+        </a>
+        
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <div class="searchbaroutside" >
+            <div class="search-bar" id="searchBar">
+                <input type="text" id="searchInput" placeholder="Search...">
+                <button id="searchBtn"><i class="bx bx-search"></i></button>
+            </div>
+        </div>
+
+        <!-- menu  -->
+        <ul class="navbar">
+            <li><a href="#home" class="home-active">Home</a></li>
+            <li class="movies-dropdown">
+                <a  class="movies-link">Categories</a>
+                <div class="movies-dropdown-content">
+                    <div class="movies-buttons">
+                        <a href="/Hollywood/hollywood.html">Hollywood</a>
+                        <a href="/Bollywood/bollywood.html">Bollywood</a>
+                        <a href="/South/south.html">South</a>
+                    </div>
+                </div>
+            </li>
+            
+            <li><a href="#aboutme">Web Sries</a></li>
+            <li><a href="#coming">Coming</a></li>
+            <li><a href="#aboutme">Blog</a></li>
+
+            <div class="searchbarinside" >
+                <div class="search-bar" id="searchBar">
+                    <input type="text" id="searchInput" placeholder="Search...">
+                    <button id="searchBtn"><i class="bx bx-search"></i></button>
+                </div>
+            </div>
+        </ul>
+          <a href="/form/form.html" class="btn">Log In</a>
+
+    </header>
+        <!-- Home  -->
+    <section class="home swiper" id="home">
+        <div class="swiper-wrapper">
+            <!-- slide1 -->
+            <div class="swiper-slide container">
+                <img class="home1" src="/pics/salaar home.png" alt="">
+                <div class="home-text">
+                    <span>South</span>
+                    <h1>Salaar <br>Part 1 – Ceasefire</h1>
+                    <a href="/download/salaar.html" class="btn">Watch Now</a>
+                    <a href="/download/salaar.html" class="play">
+                        <i class='bx bx-download' ></i>
+                    </a>
+                </div>
+            </div>
+            <!-- slide2 -->
+            <div class="swiper-slide container">
+                <img class="home2" src="/pics/aquamanhome.png" alt="">
+                <div class="home-text">
+                    <span>Marvel Universe</span>
+                    <h1>Aquaman: <br>The last Kingdom</h1>
+                    <a href="/download/aquaman2.html" class="btn">Watch Now</a>
+                    <a href="/download/aquaman2.html" class="play">
+                        <i class='bx bx-download' ></i>
+                    </a>
+                </div>
+            </div>
+            <!-- slide3 -->
+            <div class="swiper-slide container">
+                <img class="home3" src="/pics/hanuman home.png" alt="">
+                <div class="home-text">
+                    <span>South</span>
+                    <h1>Hanu Man<br></h1>
+                    <a href="/download/hanuman.html" class="btn">Watch Now</a>
+                    <a href="/download/hanuman.html" class="play">
+                        <i class='bx bx-download' ></i>
+                    </a>
+                </div>
+            </div>
+            <!-- slide4 -->
+            <div class="swiper-slide container">
+                <img class="home4" src="/pics/tiger 3 home.png" alt="">
+                <div class="home-text">
+                    <span>Bollywood</span>
+                    <h1>Tiger3 <br></h1>
+                    <a href="/download/tiger3.html" class="btn">Watch Now</a>
+                    <a href="/download/tiger3.html" class="play">
+                        <i class='bx bx-download' ></i>
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+        <div class="swiper-pagination"></div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="btn-top" title="Back to Top">
+        <i class="bx bxs-up-arrow"></i>
+    </button>
+
+    <!-- Movies -->
+    <div class="movies" id="movies">
+        <h2 class="heading">Trending This Week</h2>
+        <!-- Movies container -->
+        <div class="movies-container">
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/hanuman.jpeg" alt="">
+                </div>
+                <h3>Hanu man</h3>
+                <span>2h 30m |  Action</span>
+                <a href="/download/hanuman.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 2 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/695.jpeg" alt="">
+                </div>
+                <h3>6 9 5</h3>
+                <span>180 min | Biography</span>
+                <a href="/download/695.html" class="btn-d">Download</a>
+            </div>
+            
+            <!-- box 3 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/bhagavanthkesari.jpeg" alt="">
+                </div>
+                <h3>Bhagavanth Kesari</h3>
+                <span>2h 44m | Thriller</span>
+                <a href="/download/bhagavanth.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 4 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/acharya.jpeg" alt="">
+                </div>
+                <h3>Acharya</h3>
+                <span> 2h 34m | Action</span>
+                <!-- Update the href attribute for download buttons -->
+                <a href="/download/acharya.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 5 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/captainmiller.jpeg" alt="">
+                </div>
+                <h3>Caption Miller</h3>
+                <span>2h 45m | Adventure</span>
+                <a href="/download/captionmiller.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 6 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="pics/gunturkaaram.jpeg" alt="">
+                </div>
+                <h3>Guntur Kaaram</h3>
+                <span>176 min | Thriller</span>
+                <a href="/download/gunturkaaram.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 7 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/bitconned.jpeg" alt="">
+                </div>
+                <h3>Bitconned</h3>
+                <span>120 min | Documentary</span>
+                <a href="/download/bitconned.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 8 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/dunki.jpeg" alt="">
+                </div>
+                <h3>Dunki</h3>
+                <span>130 min | Action</span>
+                <a href="/download/dunki.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 9 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/sambahadur.jpeg" alt="">
+                </div>
+                <h3>Sam Bahadur</h3>
+                <span>2h 25m | Action</span>
+                <a href="/download/sambahdur.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 10 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/tufang.jpeg" alt="">
+                </div>
+                <h3>Tufang</h3>
+                <span>140  min | Action</span>
+                <a href="/download/tufang.html" class="btn-d">Download</a>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- coming -->
+    <section class="coming" id="coming">
+        <h2 class="heading">Coming Soon</h2>
+        <!-- coming container -->
+        <div class="coming-container swiper">
+            <div class="swiper-wrapper">
+                
+                <!-- box 1 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c1joker2.jpeg" alt="">
+                    </div>
+                    <h3>Joker 2</h3>
+                </div>
+                
+                <!-- box 2 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c2deadpool.jpeg" alt="">
+                    </div>
+                    <h3>Deadpool 3</h3>
+                </div>
+                
+                <!-- box 3 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c3Godzilla x Kong- The New Empire  .jpeg" alt="">
+                    </div>
+                    <h3>Godzilla x Kong- The New Empire</h3>
+                </div>
+                
+                <!-- box 4 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c4crack.jpeg" alt="">
+                    </div>
+                    <h3>CraKK</h3>
+                </div>
+                
+                <!-- box 5 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c5yodha.jpeg" alt="">
+                    </div>
+                    <h3>Yodha</h3>
+                </div>
+                
+                <!-- box 6 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c6munjha.jpeg" alt="">
+                    </div>
+                    <h3>Munjha</h3>
+                </div>
+                
+                <!-- box 7 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c7 kanguga .jpeg" alt="">
+                    </div>
+                    <h3>Kanguva</h3>
+                </div>
+                
+                <!-- box 8 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c8 devrapart 1 .jpeg" alt="">
+                    </div>
+                    <h3>Devrapart 1</h3>
+                </div>
+                
+                <!-- box 9 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c9game changer .jpeg" alt="">
+                    </div>
+                    <h3>Game Changer</h3>
+                </div>
+                
+                <!-- box 10 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/c10kalki 2898 ad.jpeg" alt="">
+                    </div>
+                    <h3>Kalki 2898 Ad</h3>
+                </div>
+                <!-- box 9 -->
+                <div class="swiper-slide box ">
+                    <div class="box-img">
+                        <img src="/pics/BADE MIYAN CHOTE MIYAN.jpeg" alt="">
+                    </div>
+                    <h3>Bade Miyan Chote Miyan</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Youtube -->
+    <section class="youtube">
+        <h2>Subscribe TO Get <br>More Movies</h2>
+        <form action="">
+            <input type="email" class="email" placeholder="Enter Email" required>
+            <input type="submit" value="Subscribe" class="btn">
+        </form>
+    </section>
+    <!-- footer -->
+    <footer>
+        <section class="footer">
+            <a href="#home" class="logo">
+                <i class="bx bxs-movie"></i>4uHDmovies2
+            </a>
+            <div class="social">
+                <a href="https://www.facebook.com/profile.php?id=61556190357129&mibextid=ZbWKwL"><i class="bx bxl-facebook" ></i></a>
+                <a href="https://youtube.com/@4uHdmovies-kp?si=HBz-n-LnrWM27r9e"><i class="bx bxl-youtube" ></i></a>
+                <a href="https://www.instagram.com/4uhdmovies"><i class="bx bxl-instagram" ></i></a>
+                <a href="https://telegram.me/foryouhdmovies"><i class="bx bxl-telegram" ></i></a>
+            </div>
+        </section>
+    </footer>
+    
+            <!-- About Us Section -->
+<section id="aboutme" class="about-us">
+    <div class="about-content">
+        <h2>About Us</h2>
+        <p>Welcome to our era of entertainment! We strive to bring you the latest movies  for your enjoyment. Our mission is to provide a seamless and delightful experience for all movie enthusiasts.</p>
+        <p>Join us on this cinematic journey and explore a world of thrilling stories and  adventures.</p>
+        <a href="" class="btn">Learn More</a>
+    </div>
+</section>
+    <!-- copyright -->
+    <div class="copyright">
+        <p>&#169; 4uHDmovies All Right Reserved by us.</p>
+    </div>
+        <!-- Swiper JS --> 
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>  
+        <!-- costume js -->
+        <script src="main.js"></script>
+        
+</body>
+</html>
+
+
+
+
+
+
+

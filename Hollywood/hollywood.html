@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+    <title>Hollywood</title>
+    <link rel="stylesheet" href="hollywood.css">
+    <link rel="shortcut icon" type="x-icon" href="/pics/l5.jpeg">
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+</head>
+<body>
+    <header>
+        <a href="/index.html" class="logo">
+            <img src="/pics/b5.png" alt="4uHDmovies2 Logo">
+        </a>
+        
+
+        <!-- menu  -->
+        <ul class="navbar">
+            <li><a href="/index.html" class="home-active">Home</a></li>
+            <li class="movies-dropdown">
+                <a  class="movies-link">Categories</a>
+                <div class="movies-dropdown-content">
+                    <div class="movies-buttons">
+                        <a href="/Hollywood/hollywood.html">Hollywood</a>
+                        <a href="/Bollywood/bollywood.html">Bollywood</a>
+                        <a href="/South/south.html">South</a>
+                    </div>
+                </div>
+            </li>
+            
+            <li><a href="#aboutme">About Me</a></li>
+            <a href="#" class="btn" id="Signbs" >Sign In/up</a>
+            
+        </ul>
+        <div class="search-container">
+            <div class="search-bar" id="searchBar">
+                <input type="text" id="searchInput" placeholder="Search...">
+                <button id="searchBtn"><i class="bx bx-search"></i></button>
+            </div>
+        </div>
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <a href="#" class="btn" id="Signas" >Sign In/up</a>
+        
+    </header>
+        <!-- Home  -->
+    <section class="home swiper" id="home">
+        <div class="swiper-wrapper">
+            <!-- slide1 -->
+            <div class="swiper-slide container">
+                <img src="/pics/aquamanhome.png" alt="">
+                <div class="home-text">
+                    <span>Marvel Universe</span>
+                    <h1>Aquaman: <br>The last Kingdom</h1>
+                    <a href="/download/aquaman2.html" class="btn">Watch Now</a>
+                    <a href="/download/aquaman2.html" class="play">
+                        <i class='bx bx-play' ></i>
+                    </a>
+                </div>
+            </div>
+            <!-- slide2 -->
+            <div class="swiper-slide container">
+                <img src="/pics/extraction2 home.png" alt="">
+                <div class="home-text">
+                    <span>Hollywood</span>
+                    <h1>Extraction 2 <br></h1>
+                    <a href="/download/Extraction 2.html" class="btn">Watch Now</a>
+                    <a href="" class="play">
+                        <i class='bx bx-play' ></i>
+                    </a>
+                </div>
+            </div>
+            <!-- slide3 -->
+            <div class="swiper-slide container">
+                <img src="/pics/top gun home.png" alt="">
+                <div class="home-text">
+                    <span>Hollywood</span>
+                    <h1>Top Gun 2<br></h1>
+                    <a href="/download/Top Gun 2.html" class="btn">Watch Now</a>
+                    <a href="/download/Top Gun 2.html" class="play">
+                        <i class='bx bx-play' ></i>
+                    </a>
+                </div>
+            </div>
+            <!-- slide4 -->
+            <div class="swiper-slide container">
+                <img src="/pics/barbie home.png" alt="">
+                <div class="home-text">
+                    <span>Hollywood</span>
+                    <h1>Barbie<br></h1>
+                    <a href="/download/Barbie.html" class="btn">Watch Now</a>
+                    <a href="/download/Barbie.html" class="play">
+                        <i class='bx bx-play' ></i>
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+        <div class="swiper-pagination"></div>
+    </section>
+
+        
+    <!-- Back to Top Button -->
+    <button class="btn-top" title="Back to Top">
+        <i class="bx bxs-up-arrow"></i>
+    </button>
+
+
+    <!-- Movies -->
+    <div class="movies" id="movies">
+        <h2 class="heading">Trending This Week</h2>
+        <!-- Movies container -->
+        <div class="movies-container">
+            
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Oppenheimer.jpeg" alt="">
+                </div>
+                <h3>Oppenheimer</h3>
+                <span>2h 59min | Action</span>
+                <a href="/download/Oppenheimer.html" class="btn-d">Download</a>
+            </div>
+            
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Mission- Impossible – Dead Reckoning Part One .jpeg" alt="">
+                </div>
+                <h3>Mission- Impossible – Dead Reckoning Part One </h3>
+                <span>2h 43min | Action</span>
+                <a href="/download/Mission- Impossible – Dead Reckoning Part One.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Barbie .jpeg" alt="">
+                </div>
+                <h3>Barbie</h3>
+                <span>1h 54min | Comedy</span>
+                <a href="/download/Barbie.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Killers of the Flower Moon .jpeg" alt="">
+                </div>
+                <h3>Killers of the Flower Moon </h3>
+                <span>3h 26min | Crime</span>
+                <a href="/download/Killers of the Flower Moon.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Guardians of the Galaxy Vol. 3 .jpeg" alt="">
+                </div>
+                <h3>Guardians of the Galaxy Vol. 3</h3>
+                <span>2h 29min | MCU</span>
+                <a href="/download/Guardians of the Galaxy Vol.3.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Asteroid City .jpeg" alt="">
+                </div>
+                <h3>Asteroid City</h3>
+                <span>1h 45min | Romance</span>
+                <a href="/download/Asteroid City .html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Marvels .jpeg" alt="">
+                </div>
+                <h3>The Marvels</h3>
+                <span>1h 45min | MCU</span>
+                <a href="/download/The Marvels .html" class="btn-d">Download</a>
+            </div>
+            
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Blue Beetle .jpeg" alt="">
+                </div>
+                <h3>Blue Beetle</h3>
+                <span>2h 7min | Sci-fi</span>
+                <a href="/download/Blue Beetle.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Poor Things .png" alt="">
+                </div>
+                <h3>Poor Things</h3>
+                <span>2h 21min | Comedy</span>
+                <a href="/download/Poor Things.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Flash.jpeg" alt="">
+                </div>
+                <h3>The Flash</h3>
+                <span>2h 24min | Action</span>
+                <a href="/download/The Flash.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Everything Everywhere All at Once.jpeg" alt="">
+                </div>
+                <h3>Everything Everywhere All at Once</h3>
+                <span>2h 19min | Sci-fi</span>
+                <a href="/download/Everything Everywhere All at Once.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Banshees of Inisherin .jpeg" alt="">
+                </div>
+                <h3>The Banshees of Inisherin </h3>
+                <span>1h 54min | Comedy</span>
+                <a href="/download/The Banshees of Inisherin.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Doctor Strange in the Multiverse of Madness .jpeg" alt="">
+                </div>
+                <h3>Doctor Strange in the Multiverse of Madness</h3>
+                <span>2h 6min | Fantasy</span>
+                <a href="/download/Doctor Strange in the Multiverse of Madness .html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Glass Onion- A Knives Out Mystery .jpeg" alt="">
+                </div>
+                <h3>Glass Onion- A Knives Out Mystery </h3>
+                <span>2h 19min | Mystery</span>
+                <a href="/download/Glass Onion- A Knives Out Mystery.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Jurassic World Dominion .jpeg" alt="">
+                </div>
+                <h3>Jurassic World Dominion</h3>
+                <span>2h 24min | Action</span>
+                <a href="/download/Jurassic World Dominion.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Fabelmans .jpeg" alt="">
+                </div>
+                <h3>The Fabelmans </h3>
+                <span>2h 31min | Drama</span>
+                <a href="/download/The Fabelmans .html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Menu .jpeg" alt="">
+                </div>
+                <h3>The Menu</h3>
+                <span>1h 46min | Horror</span>
+                <a href="/download/The Menu.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Tár .jpeg" alt="">
+                </div>
+                <h3>Tár</h3>
+                <span>2h 38min | Musical</span>
+                <a href="/download/Tár.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Black Adam .jpeg" alt="">
+                </div>
+                <h3>Black Adam </h3>
+                <span>2h 5min | Action</span>
+                <a href="/download/Black Adam.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/All Quiet on the Western Front .jpeg" alt="">
+                </div>
+                <h3>All Quiet on the Western Front </h3>
+                <span>2h 27min | War</span>
+                <a href="/download/All Quiet on the Western Front.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Sonic the Hedgehog 2 .jpeg" alt="">
+                </div>
+                <h3>Sonic the Hedgehog 2  </h3>
+                <span>2h 3min | Action</span>
+                <a href="/download/Sonic the Hedgehog 2.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Black Phone .jpeg" alt="">
+                </div>
+                <h3>The Black Phone</h3>
+                <span>1h 42min | Mystery</span>
+                <a href="/download/The Black Phone.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Jackass Forever .jpeg" alt="">
+                </div>
+                <h3>Jackass Forever</h3>
+                <span>1h 34min | Comedy</span>
+                <a href="/download/Jackass Forever.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Fast X.jpeg" alt="">
+                </div>
+                <h3>Fast X</h3>
+                <span>2h 21min | Action</span>
+                <a href="/download/Fast X.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/troll.jpeg" alt="">
+                </div>
+                <h3>Troll</h3>
+                <span>1h 41min | Action</span>
+                <a href="/download/troll.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Thor- Love and Thunder .jpeg" alt="">
+                </div>
+                <h3>Thor- Love and Thunder </h3>
+                <span>2h | Adventure</span>
+                <a href="/download/Thor- Love and Thunder.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Spider-Man- Across the Spider-Verse.jpeg" alt="">
+                </div>
+                <h3>Spider-Man- Across the Spider-Verse</h3>
+                <span>2h 20min | Comedy</span>
+                <a href="/download/Spider-Man- Across the Spider-Verse.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Top Gun 2.jpeg" alt="">
+                </div>
+                <h3>Top Gun 2</h3>
+                <span>2h 31min | Action</span>
+                <a href="/download/Top Gun 2.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Red Notice.jpeg" alt="">
+                </div>
+                <h3>Red Notice</h3>
+                <span>1h 58min | Comedy</span>
+                <a href="/download/Red Notice.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Shazam! 2.jpeg" alt="">
+                </div>
+                <h3>Shazam! 2</h3>
+                <span>2h 10min | Fantasy</span>
+                <a href="/download/Shazam! 2.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Suicide Squad.jpeg" alt="">
+                </div>
+                <h3>The Suicide Squad</h3>
+                <span>2h 12min | Action</span>
+                <a href="/download/The Suicide Squad.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Captain Marvel.jpeg" alt="">
+                </div>
+                <h3>Captain Marvel</h3>
+                <span>2h 5min | Sci-fi</span>
+                <a href="/download/Captain Marvel.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Wonder Woman 1984.jpeg" alt="">
+                </div>
+                <h3>Wonder Woman 1984</h3>
+                <span>2h 31min | Fantasy</span>
+                <a href="/download/Wonder Woman 1984.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Venom 2.jpeg" alt="">
+                </div>
+                <h3>Venom 2</h3>
+                <span>1h 38min | Sci-fi</span>
+                <a href="/download/Venom 2.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/The Batman.jpeg" alt="">
+                </div>
+                <h3>The Batman</h3>
+                <span>2h 56min | Crime</span>
+                <a href="/download/The Batman.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/deadpool 2.jpeg" alt="">
+                </div>
+                <h3>Deadpool 2</h3>
+                <span>1h 59min | Comedy</span>
+                <a href="/download/deadpool 2.html" class="btn-d">Download</a>
+            </div>
+
+            <!-- box 1 -->
+            <div class="box">
+                <div class="box-img">
+                    <img src="/pics/Batman vs Superman.jpeg" alt="">
+                </div>
+                <h3>Batman vs Superman</h3>
+                <span>2h 31min | Sci-fi</span>
+                <a href="/download/Batman vs Superman.html" class="btn-d">Download</a>
+            </div>
+
+
+        </div>
+    </div>
+    
+<!-- Youtube -->
+<section class="youtube">
+    <h2>Subscribe TO Get <br>More Movies</h2>
+    <form action="">
+        <input type="email" class="email" placeholder="Enter Email" required>
+        <input type="submit" value="Subscribe" class="btn">
+    </form>
+</section>
+<!-- footer -->
+<footer>
+    <section class="footer">
+        <a href="#home" class="logo">
+            <i class="bx bxs-movie"></i>4uHDmovies2
+        </a>
+        <div class="social">
+            <a href="https://www.facebook.com/profile.php?id=61556190357129&mibextid=ZbWKwL"><i class="bx bxl-facebook" ></i></a>
+            <a href="https://youtube.com/@4uHdmovies-kp?si=HBz-n-LnrWM27r9e"><i class="bx bxl-youtube" ></i></a>
+            <a href="https://www.instagram.com/4uhdmovies"><i class="bx bxl-instagram" ></i></a>
+            <a href="https://telegram.me/foryouhdmovies"><i class="bx bxl-telegram" ></i></a>
+        </div>
+    </section>
+</footer>
+
+            <!-- About Us Section -->
+    <section id="aboutme" class="about-us">
+    <div class="about-content">
+        <h2>About Us</h2>
+        <p>Welcome to our era of entertainment! We strive to bring you the latest movies  for your enjoyment. Our mission is to provide a seamless and delightful experience for all movie enthusiasts.</p>
+        <p>Join us on this cinematic journey and explore a world of thrilling stories and  adventures.</p>
+        <a href="" class="btn">Learn More</a>
+    </div>
+    </section>
+    <!-- copyright -->
+    <div class="copyright">
+        <p>&#169; 4uHDmovies All Right Reserved by us.</p>
+    </div>
+
+        <!-- Swiper JS --> 
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>  
+        <!-- costume js -->
+        <script src="hollywood.js"></script>
+        
+
+</body>
+</html>
+
