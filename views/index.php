@@ -16,7 +16,9 @@ function customHead()
  */
 function customBody()
 {
+    require_once 'components/home/hero.section.php';
     ?>
+
     <?php
 }
 ?>

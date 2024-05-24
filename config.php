@@ -14,7 +14,7 @@ define('SITE_TIMEZONE', 'Asia/Kolkata');
 define('DB_HOST', 'localhost'); 
 define('DB_USER', 'root');
 define('DB_PASS', '');
-define('DB_NAME', '4uhdmovies2');
+define('DB_NAME', '4uhdmovies');
 define('DB_PORT', '3306');
 
 // Other Configuration
