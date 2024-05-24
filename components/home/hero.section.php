@@ -1,4 +1,9 @@
 <?php
+require_once 'connection.php';
+require_once 'data/movies.php';
+$movieDatabase = new MovieDatabase($pdo);
+$heroMovies = $movieDatabase->getMovies(hero: true);
+
 /**
  * Hero Section
  * Page : Home
@@ -7,58 +12,21 @@
  */
 ?>
 
-
 <section class="home swiper" id="home">
     <div class="swiper-wrapper">
-        <!-- slide1 -->
+        <?php foreach ($heroMovies as $movie): ?>
         <div class="swiper-slide container">
-            <img class="home1" src="/pics/salaar home.png" alt="">
+            <img class="home1" src="<?= $movie['ThumbnailUrl']; ?>" alt="">
             <div class="home-text">
-                <span>South</span>
-                <h1>Salaar <br>Part 1 – Ceasefire</h1>
-                <a href="/download/salaar.html" class="btn">Watch Now</a>
-                <a href="/download/salaar.html" class="play">
+                <span><?= $movie['Genre']; ?></span>
+                <h1><?= $movie['Title']; ?></h1>
+                <a href="movies/<?= $movie['Title']; ?>" class="btn">Watch Now</a>
+                <a href="movies/<?= $movie['Title']; ?>" class="play">
                     <i class='bx bx-download'></i>
                 </a>
             </div>
         </div>
-        <!-- slide2 -->
-        <div class="swiper-slide container">
-            <img class="home2" src="/pics/aquamanhome.png" alt="">
-            <div class="home-text">
-                <span>Marvel Universe</span>
-                <h1>Aquaman: <br>The last Kingdom</h1>
-                <a href="/download/aquaman2.html" class="btn">Watch Now</a>
-                <a href="/download/aquaman2.html" class="play">
-                    <i class='bx bx-download'></i>
-                </a>
-            </div>
-        </div>
-        <!-- slide3 -->
-        <div class="swiper-slide container">
-            <img class="home3" src="/pics/hanuman home.png" alt="">
-            <div class="home-text">
-                <span>South</span>
-                <h1>Hanu Man<br></h1>
-                <a href="/download/hanuman.html" class="btn">Watch Now</a>
-                <a href="/download/hanuman.html" class="play">
-                    <i class='bx bx-download'></i>
-                </a>
-            </div>
-        </div>
-        <!-- slide4 -->
-        <div class="swiper-slide container">
-            <img class="home4" src="/pics/tiger 3 home.png" alt="">
-            <div class="home-text">
-                <span>Bollywood</span>
-                <h1>Tiger3 <br></h1>
-                <a href="/download/tiger3.html" class="btn">Watch Now</a>
-                <a href="/download/tiger3.html" class="play">
-                    <i class='bx bx-download'></i>
-                </a>
-            </div>
-        </div>
-
+        <?php endforeach; ?>
     </div>
     <div class="swiper-pagination"></div>
 </section>

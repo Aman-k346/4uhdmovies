@@ -27,26 +27,27 @@ class MovieDatabase
             $limitClause = ($limit !== null) ? "LIMIT $limit" : "";
 
             $sql = "SELECT 
-                        m.MovieID, 
-                        m.Title, 
-                        m.Description, 
-                        m.TrailerEmbedCode, 
-                        m.MovieEmbedCode, 
-                        m.ThumbnailUrl, 
-                        m.Genre, 
-                        m.ReleaseYear, 
-                        m.Duration, 
-                        m.Rating,
-                        m.Trending,
-                        m.Views,
-                        m.Favorites
-                    FROM 
-                        Movies m
-                    WHERE 1=1 "; // Start with a true condition to facilitate adding more conditions
+                    m.MovieID, 
+                    m.Title, 
+                    m.Description, 
+                    m.TrailerEmbedCode, 
+                    m.MovieEmbedCode, 
+                    m.ThumbnailUrl, 
+                    m.Genre, 
+                    m.ReleaseYear, 
+                    m.Duration, 
+                    m.Rating,
+                    m.Trending,
+                    m.Views,
+                    m.Favorites
+                FROM 
+                    Movies m
+                WHERE 1=1 ";
 
             // Add filters
             if ($genre !== null) {
-                $sql .= "AND m.Genre = :genre ";
+                $sql .= "AND m.Genre LIKE :genre ";
+                $genre = '%' . $genre . '%';
             }
             if ($releaseYear !== null) {
                 $sql .= "AND m.ReleaseYear = :releaseYear ";
@@ -71,8 +72,6 @@ class MovieDatabase
 
             // Prepare the SQL statement
             $stmt = $this->pdo->prepare($sql);
-
-            // Bind filter parameters
             if ($genre !== null) {
                 $stmt->bindValue(':genre', $genre);
             }
@@ -104,6 +103,7 @@ class MovieDatabase
         }
     }
 
+
     /**
      * Retrieves a single movie based on its ID or title.
      *
@@ -111,40 +111,46 @@ class MovieDatabase
      * @return array|null An associative array representing the movie if found, or null if not found.
      */
     public function getMovie($identifier)
-    {
-        try {
-            // Prepare the SQL query to retrieve the movie based on ID or Title
-            $sql = "SELECT 
-                        m.MovieID, 
-                        m.Title, 
-                        m.Description, 
-                        m.TrailerEmbedCode, 
-                        m.MovieEmbedCode, 
-                        m.ThumbnailUrl, 
-                        m.Genre, 
-                        m.ReleaseYear, 
-                        m.Duration, 
-                        m.Rating,
-                        m.Trending,
-                        m.Views,
-                        m.Favorites
-                    FROM 
-                        Movies m
-                    WHERE 
-                        m.MovieID = :identifier OR m.Title = :identifier";
+{
+    try {
+        // Prepare the SQL query to retrieve the movie based on ID or Title
+        $sql = "SELECT 
+                    m.MovieID, 
+                    m.Title, 
+                    m.Description, 
+                    m.TrailerEmbedCode, 
+                    m.MovieEmbedCode, 
+                    m.ThumbnailUrl, 
+                    m.Genre, 
+                    m.ReleaseYear, 
+                    m.Duration, 
+                    m.Rating,
+                    m.Trending,
+                    m.Views,
+                    m.Favorites,
+                    GROUP_CONCAT(p.ImageURL) AS PreviewImages
+                FROM 
+                    Movies m
+                LEFT JOIN 
+                    PreviewImages p ON m.MovieID = p.MovieID
+                WHERE 
+                    m.MovieID = :identifier OR m.Title = :identifier
+                GROUP BY
+                    m.MovieID";
 
-            // Prepare the SQL statement
-            $stmt = $this->pdo->prepare($sql);
-            $stmt->bindParam(':identifier', $identifier);
-            $stmt->execute();
-            $result = $stmt->fetch(PDO::FETCH_ASSOC);
-            return ($result !== false) ? $result : null;
-        } catch (PDOException $e) {
-            // Handle the error gracefully
-            // Log the error, throw an exception, or return a default value
-            return null;
-        }
+        // Prepare the SQL statement
+        $stmt = $this->pdo->prepare($sql);
+        $stmt->bindParam(':identifier', $identifier);
+        $stmt->execute();
+        $result = $stmt->fetch(PDO::FETCH_ASSOC);
+        return ($result !== false) ? $result : null;
+    } catch (PDOException $e) {
+        // Handle the error gracefully
+        // Log the error, throw an exception, or return a default value
+        return null;
     }
+}
+
 
     /**
      * Searches for movies based on the search term in their titles or descriptions.
@@ -166,27 +172,16 @@ class MovieDatabase
             $limitClause = ($limit !== null) ? "LIMIT $limit" : "";
 
             $sql = "SELECT 
-                    m.MovieID, 
-                    m.Title, 
-                    m.Description, 
-                    m.TrailerEmbedCode, 
-                    m.MovieEmbedCode, 
-                    m.ThumbnailUrl, 
-                    m.Genre, 
-                    m.ReleaseYear, 
-                    m.Duration, 
-                    m.Rating,
-                    m.Trending,
-                    m.Views,
-                    m.Favorites
-                FROM 
-                    Movies m
-                WHERE 
-                (m.Title LIKE :searchTerm OR m.Description LIKE :searchTerm) ";
+                    *
+                    FROM 
+                        Movies m
+                    WHERE 
+                        (m.Title LIKE :searchTerm OR m.Description LIKE :searchTerm) ";
 
             // Add filters
             if ($genre !== null) {
-                $sql .= "AND m.Genre = :genre ";
+                $sql .= "AND m.Genre LIKE :genre ";
+                $genre = '%' . $genre . '%';
             }
             if ($releaseYear !== null) {
                 $sql .= "AND m.ReleaseYear = :releaseYear ";
@@ -209,11 +204,9 @@ class MovieDatabase
 
             $sql .= $limitClause;
 
-            // Prepare the SQL statement
             $stmt = $this->pdo->prepare($sql);
             $stmt->bindValue(':searchTerm', "%$searchTerm%");
 
-            // Bind filter parameters
             if ($genre !== null) {
                 $stmt->bindValue(':genre', $genre);
             }
@@ -244,4 +237,5 @@ class MovieDatabase
             return [];
         }
     }
+
 }
