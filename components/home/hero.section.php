@@ -5,7 +5,6 @@
  *
  * This section displays the home page hero section 
  */
-require_once 'data/movies.php'
 ?>
 
 

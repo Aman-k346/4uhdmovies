@@ -1,4 +1,3 @@
--- Setting up database
 CREATE DATABASE IF NOT EXISTS 4uhdmovies;
 
 USE 4uhdmovies;
@@ -13,7 +12,10 @@ CREATE TABLE IF NOT EXISTS Movies (
     Genre TEXT,
     ReleaseYear YEAR,
     Duration VARCHAR(50),
-    Rating VARCHAR(10)
+    Rating VARCHAR(10),
+    Trending BOOLEAN,
+    Views INT DEFAULT 0,
+    Favorites INT DEFAULT 0
 );
 
 CREATE TABLE IF NOT EXISTS PreviewImages (
