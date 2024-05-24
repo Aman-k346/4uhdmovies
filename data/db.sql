@@ -25,6 +25,17 @@ CREATE TABLE IF NOT EXISTS PreviewImages (
     FOREIGN KEY (MovieID) REFERENCES Movies(MovieID)
 );
 
+CREATE TABLE IF NOT EXISTS coming_soon (
+    MovieID INT AUTO_INCREMENT PRIMARY KEY,
+    Title TEXT NOT NULL,
+    Description TEXT NOT NULL,
+    TrailerEmbedCode TEXT,
+    ThumbnailUrl TEXT,
+    Genre TEXT,
+    ReleaseDate DATE
+);
+
+
 
 -- Inserting data into Movies table
 INSERT INTO Movies (Title, Description, TrailerEmbedCode, MovieEmbedCode, ThumbnailUrl, Genre, ReleaseYear, Duration, Rating)

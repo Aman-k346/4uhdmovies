@@ -111,10 +111,10 @@ class MovieDatabase
      * @return array|null An associative array representing the movie if found, or null if not found.
      */
     public function getMovie($identifier)
-{
-    try {
-        // Prepare the SQL query to retrieve the movie based on ID or Title
-        $sql = "SELECT 
+    {
+        try {
+            // Prepare the SQL query to retrieve the movie based on ID or Title
+            $sql = "SELECT 
                     m.MovieID, 
                     m.Title, 
                     m.Description, 
@@ -138,18 +138,18 @@ class MovieDatabase
                 GROUP BY
                     m.MovieID";
 
-        // Prepare the SQL statement
-        $stmt = $this->pdo->prepare($sql);
-        $stmt->bindParam(':identifier', $identifier);
-        $stmt->execute();
-        $result = $stmt->fetch(PDO::FETCH_ASSOC);
-        return ($result !== false) ? $result : null;
-    } catch (PDOException $e) {
-        // Handle the error gracefully
-        // Log the error, throw an exception, or return a default value
-        return null;
+            // Prepare the SQL statement
+            $stmt = $this->pdo->prepare($sql);
+            $stmt->bindParam(':identifier', $identifier);
+            $stmt->execute();
+            $result = $stmt->fetch(PDO::FETCH_ASSOC);
+            return ($result !== false) ? $result : null;
+        } catch (PDOException $e) {
+            // Handle the error gracefully
+            // Log the error, throw an exception, or return a default value
+            return null;
+        }
     }
-}
 
 
     /**
@@ -238,4 +238,36 @@ class MovieDatabase
         }
     }
 
+    public function getComingSoon($limit = null)
+    {
+        $limitClause = ($limit !== null) ? "LIMIT :limit" : "";
+
+        $sql = "SELECT 
+                    cs.MovieID,
+                    cs.Title,
+                    cs.ThumbnailUrl
+                FROM 
+                    coming_soon cs
+                $limitClause";
+
+        try {
+            // Prepare the SQL statement
+            $stmt = $this->pdo->prepare($sql);
+
+            if ($limit !== null) {
+                $stmt->bindValue(':limit', (int) $limit, PDO::PARAM_INT);
+            }
+
+            $stmt->execute();
+            return $stmt->fetchAll(PDO::FETCH_ASSOC);
+        } catch (PDOException $e) {
+            // Handle the error gracefully
+            // Log the error, throw an exception, or return a default value
+            return [$e];
+        }
+    }
+
+
 }
+
+

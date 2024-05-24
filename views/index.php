@@ -18,6 +18,7 @@ function customBody()
 {
     require_once 'components/home/hero.section.php';
     require_once 'components/home/trending.section.php';
+    require_once 'components/home/comingsoon.section.php';
     ?>
 
     <?php
