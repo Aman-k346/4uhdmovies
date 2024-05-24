@@ -348,19 +348,24 @@ section {
   max-width: 968px;
   margin-left: auto;
   margin-right: auto;
-  font-size: 1.2rem;
-  font-weight: 500;
+  font-size: 1.5rem;
+  font-weight: bold;
   text-transform: uppercase;
   border-bottom: 1px solid var(--main-color);
+  margin-top: 4rem;
 }
 .movies-container {
   max-width: 968px;
   margin-right: auto;
   margin-left: auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, auto));
+  grid-template-columns: repeat(auto-fit, minmax(180px, 180px));
   gap: 1rem;
   margin-top: 2rem;
+}
+
+.movies-container .box {
+  max-width: 180px;
 }
 .btn-d {
   margin-top: 1rem;
@@ -370,14 +375,17 @@ section {
   background: var(--main-color);
   border-radius: 0.5rem;
   cursor: pointer;
-  padding: 0.8rem 2.7rem;
+  padding-block: 0.8rem;
+  text-align: center;
   margin-bottom: 0.8rem;
+  width: 100%;
+  transition: 0.2s all;
 }
 
 .btn-d:hover {
-  background: red;
+  background: #16e100;
   color: var(--bg-color);
-  letter-spacing: 0.1rem;
+  scale: 105%;
 }
 .box .box-img {
   width: 100%;
@@ -712,7 +720,6 @@ section {
 body {
   font-family: "Poppins", sans-serif; /* Main font */
 }
-
 
 /* Typography */
 body {

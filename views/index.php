@@ -6,9 +6,9 @@ require_once 'templates/Document.php';
  */
 function customHead()
 {
-?>
+    ?>
 
-<?php
+    <?php
 }
 
 /**
@@ -17,6 +17,7 @@ function customHead()
 function customBody()
 {
     require_once 'components/home/hero.section.php';
+    require_once 'components/home/trending.section.php';
     ?>
 
     <?php
